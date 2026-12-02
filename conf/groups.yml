@@ -64,13 +64,22 @@ Body:
       commands: true
       charcommands: true
       help: true
-      autoloot: true
-      alootid: true
-      autoloottype: true
+      mobinfo: true
+      iteminfo: true
+      whodrops: true
+      where: true
+      showexp: true
+      party: true
 
       # Feature commands
       request: true
       go: true
+      autoloot: true
+      alootid: true
+      autoloottype: true
+      storage: true
+      autotrade: true
+      
     Permissions:
       attendance: false
   - Id: 2
@@ -113,7 +122,16 @@ Body:
       langtype: true
     Permissions:
       attendance: false
-  - Id: 3
+  - Id: 6
+    Name: VIP
+    # Can do everything Players can
+    Inherit:
+      Player: true
+    Level: 0
+    Commands:
+      rates: true
+      who: true
+  - Id: 50
     Name: Support
     Inherit:
       Super Player: true
@@ -135,7 +153,7 @@ Body:
     Permissions:
       receive_requests: true
       view_equipment: true
-  - Id: 4
+  - Id: 60
     Name: Script Manager
     Inherit:
       Support: true
@@ -151,7 +169,7 @@ Body:
     LogCommands: true
     Permissions:
       any_warp: true
-  - Id: 5
+  - Id: 70
     Name: Event Manager
     Inherit:
       Support: true
@@ -193,16 +211,7 @@ Body:
     Permissions:
       can_trade: false
       any_warp: true
-  - Id: 6
-    Name: VIP
-    # Can do everything Players can
-    Inherit:
-      Player: true
-    Level: 0
-    Commands:
-      rates: true
-      who: true
-  - Id: 10
+  - Id: 80
     Name: Law Enforcement
     Inherit:
       Support: true
