@@ -118,14 +118,50 @@ Body:
     Script: |
       bonus2 bAddMonsterDropItem,608,20;
 
+  - Id: 35002
+    AegisName: Meta_Brown_Bear_Cap
+    Name: Teddybear Hat
+    Type: Armor
+    Buy: 20
+    Weight: 800
+    Defense: 3
+    Slots: 1
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    EquipLevelMin: 50
+    Refineable: true
+    View: 143
+
+  - Id: 35003
+    AegisName: Meta_Wizardry_Hat
+    Name: Mage Hat
+    Type: Armor
+    Buy: 20
+    Weight: 300
+    Defense: 1
+    Slots: 1
+    Jobs:
+      Mage: true
+      Sage: true
+      SoulLinker: true
+      Wizard: true
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    Refineable: true
+    View: 112
+    Script: |
+      bonus bInt,2;
+      bonus bMaxSP,150;
+
 # Etc
   - Id: 35000
     AegisName: Meta_Coin
     Name: Midgard Coin
     Type: Etc
     Weight: 10
-    Buy: 10
-    Sell: 10
+    Buy: 20
     Trade:
       NoDrop: false
       NoTrade: false
