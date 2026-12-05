@@ -32,6 +32,7 @@ Header:
   Type: ITEM_CASH_DB
   Version: 1
 
+Body:
   - Tab: New
     Items:
       - Item: 601
