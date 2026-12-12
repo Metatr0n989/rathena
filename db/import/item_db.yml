@@ -179,6 +179,8 @@ Body:
     Slots: 1
     Jobs:
       Merchant: true
+      Blacksmith: true
+      Alchemist: true
     Locations:
       Head_Top: true
     ArmorLevel: 1
@@ -193,6 +195,7 @@ Body:
       NoAuction: true
     Script: |
       bonus bMdef,3;
+      skill "TF_STEAL",1;
 
   - Id: 35005
     AegisName: Meta_Beret
