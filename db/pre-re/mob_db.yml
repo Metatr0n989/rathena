@@ -39266,8 +39266,8 @@ Body:
     Hp: 39500
     BaseExp: 23700
     JobExp: 13825
-    Attack: 10000
-    Attack2: 11000
+    Attack: 1193
+    Attack2: 1667
     Defense: 20
     MagicDefense: 17
     Str: 106
@@ -39302,8 +39302,10 @@ Body:
         Rate: 3000
       - Item: Delicious_Fish
         Rate: 3100
-      - Item: Sweet_Potato
-        Rate: 3000
+      - Item: Starsand_Of_Witch
+        Rate: 6250
+      - Item: Bradium
+        Rate: 25
       - Item: Tatacho_Card
         Rate: 1
         StealProtected: true
@@ -39314,8 +39316,8 @@ Body:
     Hp: 45662
     BaseExp: 27397
     JobExp: 15982
-    Attack: 15000
-    Attack2: 16000
+    Attack: 1058
+    Attack2: 1460
     Defense: 40
     MagicDefense: 25
     Str: 112
@@ -39352,10 +39354,10 @@ Body:
         Rate: 5335
       - Item: Zargon
         Rate: 5000
-      - Item: Worm_Peelings
-        Rate: 9000
       - Item: Solid_Shell
         Rate: 2500
+      - Item: Bradium
+        Rate: 5
       - Item: Centipede_Card
         Rate: 1
         StealProtected: true
@@ -39366,8 +39368,8 @@ Body:
     Hp: 10350
     BaseExp: 5175
     JobExp: 2587
-    Attack: 415
-    Attack2: 565
+    Attack: 803
+    Attack2: 1101
     Defense: 25
     MagicDefense: 10
     Str: 75
@@ -39406,6 +39408,9 @@ Body:
         Rate: 50
       - Item: Stem
         Rate: 9000
+      - Item: Nepenthes_Card
+        Rate: 1
+        StealProtected: true
   - Id: 1989
     AegisName: HILLSRION
     Name: Hillslion
@@ -39413,8 +39418,8 @@ Body:
     Hp: 34600
     BaseExp: 20760
     JobExp: 12110
-    Attack: 5000
-    Attack2: 5500
+    Attack: 995
+    Attack2: 1377
     Defense: 28
     MagicDefense: 15
     Str: 105
@@ -39449,8 +39454,8 @@ Body:
         Rate: 2000
       - Item: Wild_Beast_Claw
         Rate: 10
-      - Item: Soft_Feather
-        Rate: 120
+      - Item: Light_Granule
+        Rate: 6
       - Item: Brigan
         Rate: 4850
       - Item: Hilsrion_Card
@@ -39463,8 +39468,8 @@ Body:
     Hp: 4137000
     BaseExp: 827400
     JobExp: 413700
-    Attack: 30000
-    Attack2: 36000
+    Attack: 2190
+    Attack2: 3122
     Defense: 50
     MagicDefense: 60
     Str: 115
@@ -39499,10 +39504,13 @@ Body:
         Rate: 400
       - Item: Hard_Skin
         Rate: 9000
-      - Item: Snowy_Horn
-        Rate: 20
       - Item: Elunium
         Rate: 9000
+      - Item: Snowy_Horn
+        Rate: 10
+      - Item: Hardrock_Mommos_Card
+        Rate: 1
+        StealProtected: true
   - Id: 1991
     AegisName: TENDRILRION
     Name: Tendrilion
@@ -39511,8 +39519,8 @@ Body:
     Hp: 3657330
     BaseExp: 731466
     JobExp: 365733
-    Attack: 20000
-    Attack2: 24000
+    Attack: 1392
+    Attack2: 1954
     Defense: 33
     MagicDefense: 30
     Str: 113
@@ -39545,12 +39553,15 @@ Body:
         Rate: 100
       - Item: Horn_Of_Tendrilion
         Rate: 9000
-      - Item: Fur
-        Rate: 4000
       - Item: Tough_Vines
         Rate: 5335
       - Item: Stiff_Horn
         Rate: 4850
+      - Item: Bradium
+        Rate: 5
+      - Item: Tendrilion_Card
+        Rate: 1
+        StealProtected: true
   - Id: 1992
     AegisName: CORNUS
     Name: Cornus
@@ -39558,8 +39569,8 @@ Body:
     Hp: 41220
     BaseExp: 30854
     JobExp: 4427
-    Attack: 12000
-    Attack2: 13000
+    Attack: 946
+    Attack2: 1334
     Defense: 35
     MagicDefense: 80
     Str: 110
@@ -39592,8 +39603,8 @@ Body:
         Rate: 4000
       - Item: Soft_Feather
         Rate: 3000
-      - Item: Horseshoe
-        Rate: 6000
+      - Item: Bradium
+        Rate: 5
       - Item: Snowy_Horn
         Rate: 2
       - Item: Long_Horn
@@ -39608,8 +39619,8 @@ Body:
     Hp: 46708
     BaseExp: 30360
     JobExp: 16348
-    Attack: 8000
-    Attack2: 8800
+    Attack: 1040
+    Attack2: 1446
     Defense: 38
     MagicDefense: 15
     Str: 113
@@ -39640,14 +39651,17 @@ Body:
         Rate: 10
       - Item: Battle_Fork
         Rate: 10
-      - Item: Scale_Of_Snakes
-        Rate: 5000
       - Item: Scales_Shell
         Rate: 3500
-      - Item: Shining_Scales
-        Rate: 2000
-      - Item: Pike_
-        Rate: 20
+      - Item: Scarlet_Spear
+        Rate: 50
+      - Item: Forest_Orb
+        Rate: 5
+      - Item: Bradium
+        Rate: 5
+      - Item: Naga_Card
+        Rate: 1
+        StealProtected: true
   - Id: 1994
     AegisName: LUCIOLA_VESPA
     Name: Luciola Vespa
@@ -39655,8 +39669,8 @@ Body:
     Hp: 32600
     BaseExp: 16300
     JobExp: 11410
-    Attack: 9000
-    Attack2: 9900
+    Attack: 705
+    Attack2: 959
     Defense: 29
     MagicDefense: 5
     Str: 104
@@ -39683,20 +39697,20 @@ Body:
     Modes:
       Detector: true
     Drops:
-      - Item: Sprint_Ring
-        Rate: 2
-      - Item: Worm_Peelings
-        Rate: 9000
-      - Item: Bee_Sting
-        Rate: 9000
       - Item: Honey
         Rate: 300
-      - Item: Wind_Of_Verdure
-        Rate: 160
       - Item: Royal_Jelly
         Rate: 200
       - Item: Solid_Shell
         Rate: 3000
+      - Item: Wind_Of_Verdure
+        Rate: 160
+      - Item: Sprint_Ring
+        Rate: 2
+      - Item: Black_Wing_Suits
+        Rate: 25
+      - Item: Bradium
+        Rate: 5
       - Item: Luciola_Vespa_Card
         Rate: 1
         StealProtected: true
@@ -39733,20 +39747,23 @@ Body:
     DamageMotion: 360
     Ai: 13
     Drops:
-      - Item: Pinguicula_Corsage
-        Rate: 1
       - Item: Whip_Of_Balance
         Rate: 10
-      - Item: Centimental_Leaf
-        Rate: 10
+      - Item: Pinguicula_Corsage
+        Rate: 1
       - Item: Sharp_Leaf
         Rate: 5000
-      - Item: Great_Leaf
-        Rate: 2000
       - Item: Browny_Root
         Rate: 3000
-      - Item: Flower
-        Rate: 1000
+      - Item: Great_Leaf
+        Rate: 2000
+      - Item: Elder_Branch
+        Rate: 5
+      - Item: Forest_Robe
+        Rate: 5
+      - Item: Pinguicula_Card
+        Rate: 1
+        StealProtected: true
 #  - Id: 1996
 #    AegisName: BACSOJIN_T
 #    Name: White Lady
@@ -39791,8 +39808,8 @@ Body:
     Name: Tatacho
     Level: 106
     Hp: 39500
-    Attack: 10000
-    Attack2: 11000
+    Attack: 1193
+    Attack2: 1667
     Defense: 20
     MagicDefense: 17
     Str: 106
@@ -39821,8 +39838,8 @@ Body:
     Name: Hillslion
     Level: 105
     Hp: 34600
-    Attack: 5000
-    Attack2: 5500
+    Attack: 995
+    Attack2: 1377
     Defense: 28
     MagicDefense: 15
     Str: 105
@@ -39881,18 +39898,18 @@ Body:
     Modes:
       Detector: true
     Drops:
-      - Item: Boots_
-        Rate: 9
       - Item: Crystal_Jewel__
         Rate: 50
-      - Item: Short_Leg
-        Rate: 5335
       - Item: Zargon
         Rate: 5000
-      - Item: Worm_Peelings
-        Rate: 9000
       - Item: Solid_Shell
         Rate: 2500
+      - Item: Worm_Peelings
+        Rate: 9000
+      - Item: Short_Leg
+        Rate: 5335
+      - Item: Boots_
+        Rate: 9
       - Item: Centipede_Larva_Card
         Rate: 1
         StealProtected: true
@@ -40365,18 +40382,20 @@ Body:
     DamageMotion: 504
     Ai: 03
     Drops:
+      - Item: Honey
+        Rate: 500
+      - Item: Dragon_Canine
+        Rate: 100
+      - Item: Dragon_Scale
+        Rate: 1000
+      - Item: Dragon_Train
+        Rate: 1000
+      - Item: Dragon_Vest
+        Rate: 5
       - Item: Dragon's_Mane
         Rate: 3000
       - Item: Dragon's_Skin
         Rate: 100
-      - Item: Dragon_Canine
-        Rate: 100
-      - Item: Dragon_Train
-        Rate: 1000
-      - Item: Dragon_Scale
-        Rate: 1000
-      - Item: Honey
-        Rate: 500
       - Item: Draco_Card
         Rate: 1
         StealProtected: true
@@ -40410,6 +40429,9 @@ Body:
         Rate: 5000
       - Item: Egg_Shell
         Rate: 20
+      - Item: Egg_Of_Draco_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2015
     AegisName: PINGUICULA_D
     Name: Dark Pinguicula
@@ -40440,16 +40462,23 @@ Body:
     DamageMotion: 360
     Ai: 13
     Drops:
-      - Item: Sharp_Leaf
-        Rate: 5000
-      - Item: Great_Leaf
-        Rate: 2000
-      - Item: Browny_Root
-        Rate: 3000
       - Item: Karvodailnirol
+        Rate: 10
+      - Item: Rotha_Shield
         Rate: 10
       - Item: Withered_Flower
         Rate: 1000
+      - Item: Sharp_Leaf
+        Rate: 5000
+      - Item: Browny_Root
+        Rate: 3000
+      - Item: Great_Leaf
+        Rate: 2000
+      - Item: Elder_Branch
+        Rate: 750
+      - Item: Pinguicula_Dark_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2016
     AegisName: AQUA_ELEMENTAL
     Name: Aqua Elemental
@@ -40480,6 +40509,10 @@ Body:
     DamageMotion: 576
     Ai: 09
     Drops:
+      - Item: Starsand_Of_Witch
+        Rate: 2500
+      - Item: Waterdrop_Brooch
+        Rate: 10
       - Item: Crystalized_Teardrop
         Rate: 1000
       - Item: Fluorescent_Liquid
@@ -40496,8 +40529,8 @@ Body:
     Hp: 216600
     BaseExp: 70012
     JobExp: 34000
-    Attack: 8000
-    Attack2: 15000
+    Attack: 1096
+    Attack2: 1528
     Defense: 32
     MagicDefense: 52
     Agi: 51
@@ -40519,14 +40552,19 @@ Body:
     DamageMotion: 420
     Ai: 20
     Drops:
-      - Item: Unripe_Acorn
-        Rate: 5000
       - Item: Acorn
         Rate: 5000
-      - Item: Piece_Of_Darkness
-        Rate: 500
       - Item: Veteran_Hammer
         Rate: 100
+      - Item: Piece_Of_Darkness
+        Rate: 500
+      - Item: Bradium
+        Rate: 5
+      - Item: Unripe_Acorn
+        Rate: 5000
+      - Item: Lata_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2018
     AegisName: DUNEYRR
     Name: Duneyrr
@@ -40534,8 +40572,8 @@ Body:
     Hp: 265100
     BaseExp: 83030
     JobExp: 52000
-    Attack: 16000
-    Attack2: 19000
+    Attack: 1268
+    Attack2: 1768
     Defense: 39
     MagicDefense: 35
     Agi: 60
@@ -40559,16 +40597,21 @@ Body:
     Drops:
       - Item: Carrot
         Rate: 5000
-      - Item: Fur
-        Rate: 4000
-      - Item: Piece_Of_Darkness
-        Rate: 500
-      - Item: Eyes_Stone_Ring
-        Rate: 1
       - Item: Veteran_Sword
         Rate: 10
       - Item: Veteran_Axe
         Rate: 100
+      - Item: Eyes_Stone_Ring
+        Rate: 1
+      - Item: Fur
+        Rate: 4000
+      - Item: Piece_Of_Darkness
+        Rate: 500
+      - Item: Bradium
+        Rate: 5
+      - Item: Duneirre_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2019
     AegisName: ANCIENT_TREE
     Name: Ancient Tree
@@ -40576,8 +40619,8 @@ Body:
     Hp: 30030
     BaseExp: 11020
     JobExp: 8900
-    Attack: 13200
-    Attack2: 17400
+    Attack: 1237
+    Attack2: 1711
     Defense: 39
     MagicDefense: 43
     Agi: 30
@@ -40599,16 +40642,23 @@ Body:
     DamageMotion: 576
     Ai: 13
     Drops:
+      - Item: Dead_Tree_Cane
+        Rate: 10
+      - Item: Vital_Tree_Shoes
+        Rate: 30
       - Item: Tough_Vines
         Rate: 1000
       - Item: Great_Leaf
         Rate: 1000
       - Item: Log
         Rate: 5000
-      - Item: Dead_Tree_Cane
+      - Item: Elder_Branch
+        Rate: 5
+      - Item: Dew_Of_Old_Tree
         Rate: 10
-      - Item: Vital_Tree_Shoes
-        Rate: 30
+      - Item: Ancient_Tree_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2020
     AegisName: RHYNCHO
     Name: Rhyncho
@@ -40639,12 +40689,15 @@ Body:
     DamageMotion: 420
     Ai: 13
     Drops:
-      - Item: Fluorescent_Liquid
-        Rate: 5000
       - Item: Karvodailnirol
         Rate: 5
       - Item: Crystal_Of_Soul_01
         Rate: 500
+      - Item: Fluorescent_Liquid
+        Rate: 5000
+      - Item: Ringco_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2021
     AegisName: PHYLLA
     Name: Phylla
@@ -40675,12 +40728,15 @@ Body:
     DamageMotion: 432
     Ai: 05
     Drops:
-      - Item: Fluorescent_Liquid
-        Rate: 5000
       - Item: Detrimindexta
         Rate: 5
       - Item: Crystal_Of_Soul_02
         Rate: 500
+      - Item: Fluorescent_Liquid
+        Rate: 5000
+      - Item: Pillar_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2022
     AegisName: S_NYDHOG
     Name: Nidhoggr's Shadow
@@ -40689,8 +40745,8 @@ Body:
     BaseExp: 4800000
     JobExp: 3900000
     MvpExp: 2400000
-    Attack: 17000
-    Attack2: 49000
+    Attack: 5442
+    Attack2: 8106
     Defense: 60
     MagicDefense: 75
     Agi: 34
@@ -40722,20 +40778,23 @@ Body:
       - Item: Old_Card_Album
         Rate: 2000
     Drops:
-      - Item: Dark_Red_Scale
-        Rate: 5000
-      - Item: Treasure_Box
-        Rate: 5000
-      - Item: Gold_Ring
-        Rate: 5000
-      - Item: Cardo
-        Rate: 500
       - Item: Katzbalger
         Rate: 500
       - Item: Pole_Axe
         Rate: 500
+      - Item: Cardo
+        Rate: 500
       - Item: Piece_Of_Angent_Skin
         Rate: 2000
+      - Item: Dark_Red_Scale
+        Rate: 5000
+      - Item: Bradium
+        Rate: 5
+      - Item: Treasure_Box
+        Rate: 5000
+      - Item: Nidhogg_Shadow_Card
+        Rate: 1
+        StealProtected: true
   - Id: 2023
     AegisName: DARK_SHADOW
     Name: Dark Shadow
@@ -40743,8 +40802,8 @@ Body:
     Hp: 42900
     BaseExp: 21000
     JobExp: 14000
-    Attack: 10000
-    Attack2: 15000
+    Attack: 1384
+    Attack2: 1926
     Defense: 35
     MagicDefense: 44
     Agi: 23
@@ -40768,18 +40827,20 @@ Body:
     Modes:
       Detector: true
     Drops:
-      - Item: Piece_Of_Black_Cloth
-        Rate: 5000
+      - Item: Bradium_Stonehammer
+        Rate: 10
       - Item: Skul_Ring
-        Rate: 1000
-      - Item: Dagger_Of_Hunter
-        Rate: 5
-      - Item: Piece_Of_Darkness
         Rate: 1000
       - Item: Eyes_Stone_Ring
         Rate: 5
-      - Item: Bradium_Stonehammer
-        Rate: 10
+      - Item: Piece_Of_Darkness
+        Rate: 1000
+      - Item: Bradium
+        Rate: 5
+      - Item: Piece_Of_Black_Cloth
+        Rate: 5000
+      - Item: Dagger_Of_Hunter
+        Rate: 5
       - Item: Dark_Shadow_Card
         Rate: 1
         StealProtected: true
@@ -40790,8 +40851,8 @@ Body:
     Hp: 45200
     BaseExp: 14000
     JobExp: 18920
-    Attack: 12000
-    Attack2: 13000
+    Attack: 1367
+    Attack2: 1891
     Defense: 78
     MagicDefense: 22
     Str: 0
@@ -40816,14 +40877,21 @@ Body:
     DamageMotion: 540
     Ai: 20
     Drops:
-      - Item: Stone_Piece
-        Rate: 3000
       - Item: Stone_Heart
         Rate: 5000
-      - Item: Purified_Bradium
-        Rate: 500
       - Item: Bradium_Shield
         Rate: 10
+      - Item: Purified_Bradium
+        Rate: 500
+      - Item: Bradium
+        Rate: 250
+      - Item: Stone_Piece
+        Rate: 3000
+      - Item: Runstone_Rare
+        Rate: 5
+      - Item: Bradium_Goram_Card
+        Rate: 1
+        StealProtected: true
 #  - Id: 2025
 #    AegisName: MYSTCASE_EVENT
 #    Name: Mystcase
@@ -40922,8 +40990,8 @@ Body:
     Name: Dark Shadow
     Level: 114
     Hp: 42900
-    Attack: 10000
-    Attack2: 15000
+    Attack: 1384
+    Attack2: 1926
     Defense: 35
     MagicDefense: 44
     Agi: 23
