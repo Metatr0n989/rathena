@@ -68,8 +68,10 @@ Body:
       iteminfo: true
       whodrops: true
       where: true
+      exp: true
       showexp: true
       party: true
+      servertime: true
 
       # Feature commands
       request: true
@@ -78,6 +80,7 @@ Body:
       alootid: true
       autoloottype: true
       storage: true
+      guildstorage: true
       autotrade: true
       
     Permissions:
