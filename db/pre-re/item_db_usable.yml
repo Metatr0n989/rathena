@@ -1112,7 +1112,7 @@ Body:
     AegisName: Seed_Of_Yggdrasil
     Name: Yggdrasil Seed
     Type: Healing
-    Buy: 5000
+    Buy: 2000
     Weight: 300
     Flags:
       BuyingStore: true
