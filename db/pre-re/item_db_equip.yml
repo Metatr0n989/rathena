@@ -6879,6 +6879,29 @@ Body:
       bonus bStr,1;
       bonus bInt,2;
       bonus bDex,1;
+  - Id: 1443
+    AegisName: Scarlet_Spear
+    Name: Crimson Spear
+    Type: Weapon
+    SubType: 1hSpear
+    Buy: 20
+    Weight: 900
+    Attack: 90
+    Range: 3
+    Slots: 2
+    Jobs:
+      Crusader: true
+      Knight: true
+      Swordman: true
+    Locations:
+      Right_Hand: true
+    WeaponLevel: 3
+    EquipLevelMin: 70
+    Refineable: true
+    Script: |
+      .@r = getrefine();
+      bonus bBaseAtk,(.@r<=15?pow(.@r,2):225);
+      bonus bBaseAtk,((max(0,BaseLevel-70)/10)*5);
   - Id: 1451
     AegisName: Guisarme
     Name: Guisarme
@@ -15246,6 +15269,26 @@ Body:
       bonus bNoGemStone;
       bonus bSpeedRate,25;
       bonus bNoWalkDelay;
+  - Id: 2148
+    AegisName: Rotha_Shield
+    Name: Rosa Shield
+    Type: Armor
+    Buy: 56000
+    Weight: 1300
+    Defense: 120
+    Slots: 1
+    Jobs:
+      Crusader: true
+      Knight: true
+    Classes:
+      All_Third: true
+      Fourth: true
+    Locations:
+      Left_Hand: true
+    ArmorLevel: 1
+    EquipLevelMin: 100
+    Refineable: true
+    View: 3
   - Id: 2201
     AegisName: Sunglasses
     Name: Sunglasses
@@ -24790,6 +24833,27 @@ Body:
       skill "MG_COLDBOLT",1;
       skill "MG_FIREWALL",1;
       skill "MG_FIREBOLT",1;
+  - Id: 2862
+    AegisName: Forest_Orb
+    Name: Forest Orb
+    Type: Armor
+    Buy: 20
+    Weight: 200
+    Defense: 2
+    Jobs:
+      Wizard: true
+    Classes:
+      All_Third: true
+      Fourth: true
+    Locations:
+      Both_Accessory: true
+    ArmorLevel: 1
+    EquipLevelMin: 100
+    Script: |
+      bonus bMdef,2;
+      bonus bInt,1;
+      bonus2 bSubEle,Ele_Earth,15;
+      bonus5 bAutoSpellWhenHit,"WZ_QUAGMIRE",3,30,BF_WEAPON|BF_MAGIC,1;
   - Id: 5001
     AegisName: Headset
     Name: Headset
@@ -40512,6 +40576,52 @@ Body:
       NoGuildStorage: true
       NoMail: true
       NoAuction: true
+  - Id: 15028
+    AegisName: Forest_Robe
+    Name: Forest Robe
+    Type: Armor
+    Buy: 20
+    Weight: 500
+    Defense: 40
+    Jobs:
+      Wizard: true
+    Classes:
+      All_Third: true
+      Fourth: true
+    Locations:
+      Armor: true
+    ArmorLevel: 1
+    EquipLevelMin: 100
+    Refineable: true
+    Script: |
+      bonus bDefEle,Ele_Earth;
+      bonus bMdef,10;
+      bonus bInt,1;
+      bonus2 bSkillVariableCast,"WZ_HEAVENDRIVE",-3000;
+      if (readparam(bInt)>=120) {
+         bonus bInt,1;
+      }
+  - Id: 15043
+    AegisName: Black_Wing_Suits
+    Name: Black Wing Suits
+    Type: Armor
+    Buy: 20
+    Weight: 100
+    Defense: 45
+    Slots: 1
+    Jobs:
+      Hunter: true
+    Classes:
+      All_Third: true
+      Fourth: true
+    Locations:
+      Armor: true
+    ArmorLevel: 1
+    EquipLevelMin: 100
+    Refineable: true
+    Script: |
+      bonus bInt,2;
+      bonus bBaseAtk,getrefine()*3;
   - Id: 16000
     AegisName: Erde
     Name: Erde

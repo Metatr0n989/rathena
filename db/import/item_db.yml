@@ -132,6 +132,13 @@ Body:
     EquipLevelMin: 50
     Refineable: true
     View: 143
+    Trade:
+      NoDrop: true
+      NoTrade: true
+      NoCart: true
+      NoGuildStorage: true
+      NoMail: true
+      NoAuction: true
 
   - Id: 35003
     AegisName: Meta_Wizardry_Hat
@@ -151,9 +158,94 @@ Body:
     ArmorLevel: 1
     Refineable: true
     View: 112
+    Trade:
+      NoDrop: true
+      NoTrade: true
+      NoCart: true
+      NoGuildStorage: true
+      NoMail: true
+      NoAuction: true
     Script: |
       bonus bInt,2;
       bonus bMaxSP,150;
+
+  - Id: 35004
+    AegisName: Meta_Small_Hat
+    Name: Small Hat
+    Type: Armor
+    Buy: 20
+    Weight: 100
+    Defense: 5
+    Slots: 1
+    Jobs:
+      Merchant: true
+      Blacksmith: true
+      Alchemist: true
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    Refineable: true
+    View: 35
+    Trade:
+      NoDrop: true
+      NoTrade: true
+      NoCart: true
+      NoGuildStorage: true
+      NoMail: true
+      NoAuction: true
+    Script: |
+      bonus bMdef,3;
+      skill "TF_STEAL",1;
+
+  - Id: 35005
+    AegisName: Meta_Beret
+    Name: Beret
+    Type: Armor
+    Buy: 20
+    Weight: 700
+    Slots: 1
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    View: 226
+    Trade:
+      NoDrop: true
+      NoTrade: true
+      NoCart: true
+      NoGuildStorage: true
+      NoMail: true
+      NoAuction: true
+    Script: |
+      bonus2 bSubRace,RC_DemiHuman,10;
+      bonus2 bSubRace,RC_Player_Human,10;
+
+  - Id: 35006
+    AegisName: Meta_Drooping_Kitty
+    Name: Drooping Cat
+    Type: Armor
+    Buy: 20
+    Weight: 500
+    Defense: 1
+    Slots: 1
+    Jobs:
+      All: true
+      Novice: false
+      SuperNovice: false
+    Locations:
+      Head_Top: true
+    ArmorLevel: 1
+    Refineable: true
+    View: 142
+    Trade:
+      NoDrop: true
+      NoTrade: true
+      NoCart: true
+      NoGuildStorage: true
+      NoMail: true
+      NoAuction: true
+    Script: |
+      bonus bMdef,15;
+      bonus2 bResEff,Eff_Curse,3000;
 
 # Etc
   - Id: 35000
