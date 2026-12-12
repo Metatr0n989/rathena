@@ -1,0 +1,36 @@
+//===== rAthena Script ======================================= 
+//= MetaDayNightCycle
+//===== By: ================================================== 
+//= Metatr0n
+//===== Current Version: =====================================
+//= 1.0
+//===== Compatible With: ===================================== 
+//= rAthena Project
+//===== Description: ========================================= 
+//= Creates a day-night-cycle on the server
+//===== Additional Comments: ================================= 
+//= 1.0 First version
+//============================================================ 
+
+-	script	MetaDayNightCycle	-1,{
+	end;
+
+// Synchronize day/night state on server startup
+OnInit:
+    if (gettime(DT_HOUR) >= 7 && gettime(DT_HOUR) < 19) {
+        atcommand "@day";
+    } else {
+        atcommand "@night";
+    }
+    end;
+
+// Triggers every day at 07:00 (7:00 AM server time)
+OnClock0700:
+    atcommand "@day";
+    end;
+
+// Triggers every day at 19:00 (7:00 PM server time)
+OnClock1900:
+    atcommand "@night";
+    end;
+}
