@@ -1,10 +1,9 @@
 #!/bin/bash
 
+export LC_ALL=C
+
 shopt -s nullglob
 files=(./*.sql)
-
-IFS=$'\n' files=($(printf '%s\n' "${files[@]}" | sort))
-unset IFS
 
 if [ ${#files[@]} -eq 0 ]; then
     echo "No SQL files found."
